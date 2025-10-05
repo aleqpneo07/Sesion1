@@ -6,6 +6,7 @@ public class main {
 		int x = 2+2;
 
 		
+		
 	}
 
 }
